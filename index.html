@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <title>DNA Moda Feminina</title>
+</head>
+
+<body>
+    <nav>
+        <div>
+            <div class="superior">
+                <div>
+                    <p>Enviamos para todo o Brasil!</p>
+                </div>
+                <div class="espacamentoSuperior">
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-whatsapp"></i>
+                </div>
+            </div>
+            <div class="navegador">
+                <div class="logoNavegador">
+                    <img src="img/logo.png" alt="Logo DNA Moda Feminina">
+                </div>
+                <div class="linksNavegador" id="linksMenu">
+                    <a href="#inicio">Início</a>
+                    <a href="#categorias">Categorias</a>
+                    <a href="#pecas">Peças</a>
+                    <span class="tracoNav"></span>
+                </div>
+                <div class="alinhamentoNavegador">
+                    <div class="busca">
+                        <i class="bi bi-search"></i>
+                        <input type="text" placeholder="Buscar por Categoria...">
+                    </div>
+                    <div>
+                        <a href="sacola.html" class="bolsaNavegador" aria-label="Abrir sacola">
+                            <i class="bi bi-handbag"></i>
+                            <span id="contadorSacola" hidden>0</span>
+                        </a>
+                    </div>
+                    <div>
+                        <button class="btnMenu" id="btnMenu" aria-label="Abrir menu" aria-expanded="false"
+                            aria-controls="linksMenu">
+                            <i class="bi bi-list"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+    <main>
+        <section id="inicio">
+            <div class="alinhamentoInicio">
+                <div class="superiorInicio">
+                    <div class="carrossel" id="carrossel" aria-roledescription="carrossel"
+                        aria-label="Últimas peças lançadas">
+                    </div>
+                    <div class="superiorDireito">
+                        <h1>Seu estilo, sua <span>essência</span>.</h1>
+                        <h2>Vista sua personalidade · Viva a sua elegância.</h2>
+                        <p>Encontre a combinação perfeita entre elegância, conforto e autenticidade. Peças escolhidas
+                            para valorizar quem você é e transformar cada produção em uma expressão do seu estilo.</p>
+                        <div class="botoesSD">
+                            <a href="#pecas"><button class="botoesSDcorum">
+                                    Conhecer coleção <i class="bi bi-arrow-right"></i>
+                                </button></a>
+
+                            <a href=""><button class="botoesSDcordois">
+                                    Entrar em contato <i class="bi bi-whatsapp"></i>
+                                </button></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="superiorFinal">
+                    <div class="interiorSF">
+                        <i class="bi bi-gem"></i>
+                        <p>Qualidade em cada detalhe</p>
+                    </div>
+                    <div class="interiorSF">
+                        <div>
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <div>
+                            <p>Compra segura</p>
+                        </div>
+                    </div>
+                    <div class="interiorSF">
+                        <i class="bi bi-truck"></i>
+                        <p>Entrega segura para todo o Brasil</p>
+                    </div>
+                    <div class="interiorSF">
+                        <i class="bi bi-heart"></i>
+                        <p>Moda que faz você se sentir bem</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="categorias">
+            <div class="categoria">
+
+                <div>
+                    <h3 class="titulo">CATEGORIAS</h3>
+                </div>
+
+                <div class="alinhamentoCategoria">
+                    <div class="card">
+                        <img src="img/vestido.png" alt="Vestidos">
+                        <div class="alinhamentoCard">
+                            <p>Vestidos</p>
+                            <button data-filtro="vestidos"><i class="bi bi-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/conjunto.png" alt="Conjuntos">
+                        <div class="alinhamentoCard">
+                            <p>Conjuntos</p>
+                            <button data-filtro="conjuntos"><i class="bi bi-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/blusa.png" alt="Blusas">
+                        <div class="alinhamentoCard">
+                            <p>Blusas</p>
+                            <button data-filtro="blusas"><i class="bi bi-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/macacao.png" alt="Macacões">
+                        <div class="alinhamentoCard">
+                            <p>Macacões</p>
+                            <button data-filtro="macacoes"><i class="bi bi-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/calca.png" alt="Calças & Shorts">
+                        <div class="alinhamentoCard">
+                            <p>Calças & Shorts</p>
+                            <button data-filtro="calcas-shorts"><i class="bi bi-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/saia.png" alt="Saias">
+                        <div class="alinhamentoCard">
+                            <p>Saias</p>
+                            <button data-filtro="saias"><i class="bi bi-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="pecas">
+            <div class="categoria">
+                <div>
+                    <h3 class="titulo">PEÇAS</h3>
+                </div>
+                <div class="gridPecas">
+                </div>
+                <div class="estadoCatalogo" id="estadoCatalogo" hidden aria-live="polite"></div>
+
+                <div class="sobre">
+                    <div class="sobreEsquerdo">
+                        <div>
+                            <img src="img/logoEscrita.png" alt="Logo DNA Moda Feminina">
+                        </div>
+                        <div>
+                            <h5>Sobre DNA</h5>
+                            <p>Mais que moda, uma loja feita com muito amor, dedicação e carinho para você se sentir
+                                ainda mais incrível!</p>
+                            <div>
+                                <p><i class="bi bi-geo-alt-fill"></i> Patos de Minas - MG</p>
+                                <p><i class="bi bi-truck"></i> Enviamos para todo o Brasil!</p>
+                                <p><i class="bi bi-x-circle-fill"></i> Não realizamos trocas de roupas das promoções</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sobreDireito">
+                        <h6>Como comprar?</h6>
+                        <div class="internoSD">
+                            <div class="alinhamentoSD">
+                                <div>
+                                    <i class="bi bi-handbag-fill"></i>
+                                </div>
+                                <div>
+                                    <p>1. Escolha as suas peças</p>
+                                </div>
+                            </div>
+                            <div class="alinhamentoSD">
+                                <div>
+                                    <i class="bi bi-whatsapp"></i>
+                                </div>
+                                <div>
+                                    <p>2. Solicite sua compra pelo WhatsApp</p>
+                                </div>
+                            </div>
+                            <div class="alinhamentoSD">
+                                <div>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                </div>
+                                <div>
+                                    <p>3. Espere a confirmação da loja</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="rodape">
+            <div class="itensRodape">
+
+                <div class="rodapeEsquerda">
+                    <div>
+                        <img src="img/logo.png" alt="Logo DNA Moda Feminina">
+                    </div>
+                    <div>
+                        <a href="#pecas"><button>
+                                <i class="bi bi-arrow-up-right-circle"></i> Conhecer as peças
+                            </button></a>
+                    </div>
+                </div>
+
+                <div>
+                    <img class="imagemRodape" src="img/image 1.png" alt="Moda que te faz bem!">
+                </div>
+
+                <div class="rodapeDireita">
+                    <div class="redesRodape">
+                        <i class="bi bi-instagram"></i>
+                        <i class="bi bi-whatsapp"></i>
+                    </div>
+                    <div>
+                        <a href=""><button>
+                                <i class="bi bi-chat-dots"></i> Fale comigo
+                            </button></a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="footerFim">
+                <p>© DNA Moda Feminina - Dayana Aparecida Silva</p>
+                <a href="https://moralesthalys-portfolio.netlify.app/">Desenvolvido por Thalys Morales</a>
+            </div>
+        </div>
+    </footer>
+    <!-- MODAL (um só pra todas as peças; o script.js preenche os dados) -->
+    <div class="modalFundo" id="modalFundo" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+            <button class="modalFechar" id="modalFechar" aria-label="Fechar">X</button>
+
+            <div class="modalConteudo" id="modalConteudo">
+                <img id="modalImg" src="" alt="">
+                <div class="modalInfo">
+                    <h2 id="modalTitulo"></h2>
+                    <p class="modalCodigo" id="modalCodigo"></p>
+
+                    <p class="modalRotulo"><i class="bi bi-arrows-fullscreen"></i> Tamanho</p>
+                    <div class="modalTamanhos" id="modalTamanhos"></div>
+
+                    <p class="modalRotulo"><i class="bi bi-box-seam"></i> Quantidade</p>
+                    <div class="modalLinha">
+                        <div class="stepper">
+                            <button id="modalMenos" aria-label="Diminuir">−</button>
+                            <span id="modalQtd">1</span>
+                            <button id="modalMais" aria-label="Aumentar">+</button>
+                        </div>
+                        <strong id="modalPreco"></strong>
+                    </div>
+
+                    <button class="btnCheio modalAcao" id="modalAcao"></button>
+                    <p class="modalAviso" id="modalAviso"></p>
+                </div>
+            </div>
+
+            <!-- Confirmação (só no fluxo "Adicionar à sacola") -->
+            <div class="modalConfirma" id="modalConfirma" hidden>
+                <i class="bi bi-check-circle-fill"></i>
+                <h2>Peça adicionada à sacola!</h2>
+                <div class="modalBotoes">
+                    <button class="btnContorno" id="confContinuar">Continuar comprando</button>
+                    <a class="btnCheio" href="sacola.html">Ver sacola</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+    <script type="module" src="produtos.js"></script>
+    <script defer src="sacola.js"></script>
+    <script defer src="interactive.js"></script>
+    <script defer src="carrossel.js"></script>
+</body>
+
+</html>

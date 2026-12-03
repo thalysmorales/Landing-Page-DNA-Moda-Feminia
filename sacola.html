@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <title>Sacola | DNA Moda Feminina</title>
+</head>
+
+<body>
+    <nav>
+        <div>
+            <div class="superior">
+                <div>
+                    <p>Enviamos para todo o Brasil!</p>
+                </div>
+                <div class="espacamentoSuperior">
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-whatsapp"></i>
+                </div>
+            </div>
+            <div class="navegador">
+                <div class="logoNavegador">
+                    <a href="index.html"><img src="img/logo.png" alt="Logo DNA Moda Feminina"></a>
+                </div>
+                <div class="linksNavegador">
+                    <a href="index.html#inicio">Início</a>
+                    <a href="index.html#categorias">Categorias</a>
+                    <a href="index.html#pecas">Peças</a>
+                    <span class="tracoNav"></span>
+                </div>
+                <div class="alinhamentoNavegador">
+                    <div class="busca">
+                        <i class="bi bi-search"></i>
+                        <input type="text" placeholder="Buscar por Categoria...">
+                    </div>
+                    <a href="sacola.html" class="bolsaNavegador" aria-label="Abrir sacola">
+                        <i class="bi bi-handbag"></i>
+                        <span id="contadorSacola" hidden>0</span>
+                    </a>
+                    <div>
+                        <button class="btnMenu" id="btnMenu" aria-label="Abrir menu" aria-expanded="false"
+                            aria-controls="linksMenu">
+                            <i class="bi bi-list"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <main class="sacolaPagina">
+
+        <!-- Versão CHEIA -->
+        <section id="sacolaCheia" hidden>
+            <div class="sacolaTabela">
+                <div class="sacolaCabecalho">
+                    <span>Produto</span><span>Tamanho</span><span>Quantidade</span><span>Preço</span><span>Subtotal</span><span></span>
+                </div>
+                <div id="sacolaLista"></div>
+            </div>
+            <div class="sacolaRodape">
+                <a class="btnContorno" href="index.html#pecas"><i class="bi bi-chevron-left"></i> Continuar
+                    comprando</a>
+                <div class="sacolaTotais">
+                    <p class="totalPilula">Total da Sacola: <strong id="sacolaTotal"></strong></p>
+                    <button class="btnCheio" id="finalizar"><i class="bi bi-whatsapp"></i> Finalizar Solicitação de
+                        compra</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Versão VAZIA -->
+        <section id="sacolaVazia" class="sacolaVazia" hidden>
+            <img src="img/sacolavazia.png" alt="Sacola rosa com borboleta dourada">
+            <h1>Sua sacola está vazia!</h1>
+            <p>Que tal dar uma olhada nas nossas peças?</p>
+            <a class="btnCheio" href="index.html#pecas">Ver catálogo de peças <i class="bi bi-chevron-right"></i></a>
+        </section>
+
+    </main>
+    <footer>
+        <div class="rodape">
+            <div class="itensRodape">
+                <div class="rodapeEsquerda">
+                    <div>
+                        <img src="img/logo.png" alt="Logo DNA Moda Feminina">
+                    </div>
+                    <div>
+                        <a href="index.html#pecas"><button>
+                                <i class="bi bi-arrow-up-right-circle"></i> Conhecer as peças
+                            </button></a>
+                    </div>
+                </div>
+                <div>
+                    <img class="imagemRodape" src="img/image 1.png" alt="Moda que te faz bem!">
+                </div>
+                <div class="rodapeDireita">
+                    <div class="redesRodape">
+                        <i class="bi bi-instagram"></i>
+                        <i class="bi bi-whatsapp"></i>
+                    </div>
+                    <div>
+                        <a href=""><button>
+                                <i class="bi bi-chat-dots"></i> Fale comigo
+                            </button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footerFim">
+                <p>© DNA Moda Feminina - Dayana Aparecida Silva</p>
+                <a href="https://moralesthalys-portfolio.netlify.app/">Desenvolvido por Thalys Morales</a>
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="produtos.js"></script>
+    <script defer src="sacola.js"></script>
+    <script defer src="sacola-pagina.js"></script>
+</body>
+
+</html>

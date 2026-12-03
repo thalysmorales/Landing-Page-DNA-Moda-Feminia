@@ -1,0 +1,357 @@
+/* admin-estilo.css - mesma paleta do site */
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  background: #FFF8F3;
+  color: #2B1B24;
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.btn {
+  border: 1px solid #750D2C;
+  background: #750D2C;
+  color: #FFF8F3;
+  border-radius: 999px;
+  padding: 0.6rem 1.3rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn.contorno {
+  background: transparent;
+  color: #750D2C;
+}
+
+.btn.perigo {
+  background: transparent;
+  color: #B3261E;
+  border-color: #B3261E;
+}
+
+.btn:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #B8862B;
+  outline-offset: 2px;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.9rem;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #CDB8AE;
+  border-radius: 0.8rem;
+  background: #fff;
+  font: inherit;
+}
+
+.login {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.caixa {
+  width: 100%;
+  max-width: 22rem;
+  background: #FAE9E7;
+  border-radius: 2rem;
+  padding: 2rem;
+}
+
+.caixa h1 {
+  margin-bottom: 1.2rem;
+}
+
+.caixa .btn {
+  width: 100%;
+}
+
+.dica {
+  font-size: 0.8rem;
+  text-align: center;
+  margin: 0.8rem 0 0;
+}
+
+.erro {
+  color: #B3261E;
+  font-size: 0.85rem;
+  margin: 0.6rem 0 0;
+}
+
+main {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.abas {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.aba {
+  border: 1px solid #750D2C;
+  background: transparent;
+  color: #750D2C;
+  border-radius: 999px;
+  padding: 0.5rem 1.2rem;
+  cursor: pointer;
+}
+
+.aba.ativa {
+  background: #750D2C;
+  color: #FFF8F3;
+}
+
+.busca {
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.cartao {
+  background: #FAE9E7;
+  border-radius: 1.5rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.peca {
+  display: grid;
+  grid-template-columns: 5rem 1fr auto;
+  gap: 1rem;
+  align-items: center;
+}
+
+.peca.oculta {
+  opacity: 0.55;
+}
+
+.peca img {
+  width: 5rem;
+  height: 5.5rem;
+  object-fit: cover;
+  border-radius: 1rem;
+  border: 2px solid #B8862B;
+  background: #fff;
+}
+
+.dados {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.estoques {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-top: 0.4rem;
+}
+
+.est {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #FFF8F3;
+  border: 1px solid #CDB8AE;
+  border-radius: 999px;
+  padding: 0.2rem 0.4rem 0.2rem 0.8rem;
+}
+
+.est button {
+  width: 1.8rem;
+  height: 1.8rem;
+  border: none;
+  border-radius: 50%;
+  background: #F0CECA;
+  color: #750D2C;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.est b {
+  min-width: 1.4rem;
+  text-align: center;
+}
+
+.lado {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.vazio,
+.info {
+  text-align: center;
+}
+
+.info {
+  margin-top: 0;
+}
+
+.formulario {
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.trio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+}
+
+.aviso {
+  position: fixed;
+  bottom: 1.2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #750D2C;
+  color: #FFF8F3;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+}
+
+@media (max-width: 768px) {
+  .peca {
+    grid-template-columns: 4rem 1fr;
+  }
+
+  .peca img {
+    width: 4rem;
+    height: 4.5rem;
+  }
+
+  .lado {
+    grid-column: 1 / -1;
+    flex-direction: row;
+  }
+
+  .lado .btn {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
+/* =====================================================================
+   ADIÇÕES AO admin.css  -  cole TUDO isto NO FINAL do seu admin.css
+   ===================================================================== */
+
+/* Caixinha "Peça em promoção": o "input { width: 100% }" do admin deixaria ela gigante */
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.check input {
+  width: auto;
+  margin: 0;
+  accent-color: #750D2C;
+}
+
+/* Fotos atuais na edição */
+.rotuloFotos {
+  margin: 0 0 0.4rem;
+  font-size: 0.85rem;
+}
+
+.fotosAtuais {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+}
+
+.fotoAtual {
+  position: relative;
+  width: 4.5rem;
+  height: 5rem;
+}
+
+.fotoAtual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.8rem;
+  border: 2px solid #B8862B;
+  background: #fff;
+}
+
+.fotoAtual button {
+  position: absolute;
+  top: -0.4rem;
+  right: -0.4rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: #750D2C;
+  color: #FFF8F3;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Botão "Cancelar edição" fica ao lado do "Salvar" */
+#btnCancelarEdicao {
+  margin-left: 0.6rem;
+}
+
+/* Preço promocional na lista de peças */
+.valorPromo {
+  color: #750D2C;
+}
+
+.etiquetaPromo {
+  margin-left: 0.3rem;
+  padding: 0.05rem 0.5rem;
+  border: 1px solid #B8862B;
+  border-radius: 999px;
+  background: #FFF8F3;
+  color: #750D2C;
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 700;
+}

@@ -1,0 +1,1540 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+html {
+    scroll-padding-top: 8rem;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    background-color: #FFF8F3;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.btnCheio,
+.btnContorno {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    padding: 0.7rem 1.5rem;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btnCheio {
+    background: #750D2C;
+    color: #FFF8F3;
+    border: 1px solid #750D2C;
+}
+
+.btnContorno {
+    background: transparent;
+    color: #750D2C;
+    border: 1px solid #750D2C;
+}
+
+.stepper {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.9rem;
+    background: #FFF8F3;
+    border: 1px solid #750D2C;
+    border-radius: 999px;
+    padding: 0.25rem;
+}
+
+.stepper button {
+    width: 2rem;
+    height: 2rem;
+    border: none;
+    border-radius: 50%;
+    background: #F0CECA;
+    color: #750D2C;
+    font-size: 1.2rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* ===== Menu: traço e contador ===== */
+.linksNavegador {
+    position: relative;
+    padding-bottom: 0.4rem;
+}
+
+.tracoNav {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 0;
+    background: #B8862B;
+    opacity: 0;
+}
+
+.bolsaNavegador {
+    position: relative;
+    display: flex;
+    color: #C2416B;
+    text-decoration: none;
+}
+
+.bolsaNavegador i {
+    font-size: 1.8rem;
+    color: #C2416B;
+}
+
+#contadorSacola {
+    position: absolute;
+    top: -0.3rem;
+    right: -0.5rem;
+    min-width: 1.1rem;
+    height: 1.1rem;
+    padding: 0 0.2rem;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: #750D2C;
+    color: #FFF8F3;
+    font-size: 0.7rem;
+}
+
+
+.superior {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-color: #2B1B24;
+    color: #FFF8F3;
+    height: 1.5rem;
+}
+
+.superior i {
+    color: #FFF8F3;
+}
+
+.espacamentoSuperior {
+    position: absolute;
+    right: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.navegador {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 0 1rem;
+}
+
+.navegador img {
+    width: 5rem;
+    height: 5rem;
+    object-fit: cover;
+    align-items: flex-start;
+    align-self: flex-start;
+}
+
+.logoNavegador {
+    justify-self: start;
+}
+
+.linksNavegador {
+    display: flex;
+    gap: 3rem;
+}
+
+.navegador a {
+    text-decoration: none;
+    color: #2B1B24;
+}
+
+.alinhamentoNavegador {
+    display: flex;
+    justify-self: end;
+    align-items: center;
+    gap: 1rem;
+}
+
+.busca {
+    position: relative;
+    display: inline-block;
+}
+
+.busca i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #F2A7A0;
+    pointer-events: none;
+}
+
+.busca input {
+    padding-left: 2rem;
+    height: 2.5rem;
+    border: 1px solid #C2416B;
+    border-radius: 1rem;
+
+}
+
+.bolsaNavegador i {
+    color: #C2416B;
+    font-size: 1.8rem;
+}
+
+.bolsaNavegador button {
+    border: none;
+    background-color: transparent;
+
+}
+
+/*Início*/
+
+.alinhamentoInicio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1rem;
+}
+
+.alinhamentoInicio img {
+    border-radius: 2rem;
+    border: 1px solid #B8862B;
+    width: 25rem;
+    height: 30rem;
+    object-fit: cover;
+}
+
+.superiorInicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+}
+
+.superiorDireito {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 35.4375rem;
+}
+
+.superiorDireito h1 {
+    font-size: 2.75rem;
+    font-weight: bold;
+    color: #2B1B24;
+    margin: 0;
+}
+
+.superiorDireito span {
+    font-size: 2.75rem;
+    font-weight: bold;
+    color: #F2A7A0;
+    margin: 0;
+}
+
+.superiorDireito h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2B1B24;
+    margin: 0;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.superiorDireito p {
+    width: 35.125rem;
+    height: 7.25rem;
+    color: #2B1B24;
+    text-align: justify;
+    font-size: 1.5rem;
+    margin: 0;
+    padding-bottom: 1.5rem;
+}
+
+.botoesSD {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.botoesSD i {
+    padding-left: 0.5rem;
+}
+
+.botoesSD button {
+    width: 15.3125rem;
+    height: 3.0625rem;
+    border-radius: 2rem;
+}
+
+.botoesSDcorum {
+    border: 1px solid #2B1B24;
+    background-color: transparent;
+    color: #2B1B24 !important;
+}
+
+.botoesSDcordois {
+    border: 1px solid #2B1B24;
+    background-color: #BD5E7D;
+    color: #FFF8F3;
+}
+
+.superiorFinal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F0CECA;
+    border: 1px solid #B8862B;
+    padding: 1rem;
+    gap: 2.5rem;
+    border-radius: 2rem;
+    margin-top: 1rem;
+}
+
+.superiorFinal i {
+    color: #733F6B;
+    font-size: 1.5rem;
+}
+
+.superiorFinal p {
+    color: #2B1B24;
+}
+
+.interiorSF {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/*CATEGORIAS*/
+
+.titulo {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 100;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #B8862B;
+}
+
+.categoria {
+    width: 100%;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-top: 3rem;
+}
+
+.alinhamentoCategoria {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #FAE9E7;
+    border-radius: 2rem;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+.card i {
+    background-color: #FFF8F3;
+    color: #2B1B24;
+    padding: 0.5rem;
+    border-radius: 100%;
+}
+
+.card img {
+    width: 8.3125rem;
+    height: 9.5625rem;
+}
+
+.card button {
+    border: none;
+    background-color: transparent;
+}
+
+.alinhamentoCard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/*PECAS*/
+
+.gridPecas {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.cardIndividual {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    border-radius: 2rem;
+    border: 2px solid #B8862B;
+    overflow: hidden;
+    margin: 0;
+}
+
+.cardIndividual img {
+    width: 100%;
+    height: 19rem;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #B8862B;
+}
+
+.cardIndividual>div:nth-child(2) {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.tituloPeca {
+    flex: 1;
+    font-size: 1.1rem;
+    font-weight: 100;
+    padding: 0.5rem;
+    margin: 0;
+}
+
+.cardAlinha {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+.cardAlinha p {
+    font-weight: bold;
+}
+
+.alinhamentoTamanho {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.alinhamentoTamanho p {
+    font-weight: 100;
+}
+
+.alinhamentoTamanho p:not(:last-child)::after {
+    content: "·";
+    margin-left: 0.5rem;
+}
+
+.botaoPeca {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding-bottom: 0.75rem;
+}
+
+.botaoPeca button {
+    width: 12.375rem;
+    border-radius: 2rem;
+    color: #FFF8F3;
+    padding: 0.45rem;
+    border: none;
+    cursor: pointer;
+}
+
+.botaocorUm {
+    background-color: #589484;
+}
+
+.botaocorDois {
+    background-color: #750D2C;
+}
+
+.botaoPeca i {
+    color: #FFF8F3;
+}
+
+/*SOBRE*/
+
+.sobre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.sobreEsquerdo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2rem;
+    gap: 2rem;
+    background-color: #F0CECA;
+    padding: 2rem;
+}
+
+.sobreEsquerdo img {
+    width: 14.6875rem;
+    height: 14.6875rem;
+    object-fit: cover;
+}
+
+.sobreEsquerdo p {
+    width: 17.5625rem;
+}
+
+.sobreEsquerdo h5 {
+    color: #750D2C;
+    font-weight: bold;
+    font-size: 2rem;
+    margin: 0;
+}
+
+.sobreEsquerdo i {
+    color: #733F6B;
+}
+
+.sobreDireito {
+    width: 34.25rem;
+    height: 19rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    border-radius: 2rem;
+    border: 1px solid #B8862B;
+}
+
+.sobreDireito i {
+    font-size: 2rem;
+    color: #C2416B;
+    padding: 1rem;
+    border-radius: 100%;
+    border: 1px solid #B8862B;
+}
+
+.sobreDireito h6 {
+    padding-left: 1rem;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #750D2C;
+    margin: 0;
+    padding-bottom: 2rem;
+}
+
+.internoSD {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.alinhamentoSD {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.alinhamentoSD p {
+    padding-top: 0.5rem;
+    text-align: center;
+}
+
+/*RODAPE*/
+
+.rodape {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #750D2C;
+    color: #FFF8F3;
+    padding: 0.5rem 1.5rem;
+    margin-top: 2rem;
+}
+
+.itensRodape {
+    width: 100%;
+    max-width: 66rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+
+.rodapeEsquerda {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    justify-self: start;
+}
+
+.rodapeDireita {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    justify-self: end;
+}
+
+.redesRodape {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.redesRodape i {
+    font-size: 2.25rem;
+    color: #FFF8F3;
+}
+
+.rodape img {
+    width: 5.5rem;
+    height: 5.5rem;
+    object-fit: cover;
+}
+
+
+.rodape .imagemRodape {
+    width: 17rem;
+    height: auto;
+    object-fit: contain;
+}
+
+.rodape button {
+    background-color: transparent;
+    border: 1px solid #B8862B;
+    border-radius: 999px;
+    color: #FFF8F3;
+    padding: 0.5rem 1.25rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.rodape button i {
+    font-size: 0.9rem;
+    margin-right: 0.35rem;
+    color: #FFF8F3;
+}
+
+.footerFim {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0.5rem;
+}
+
+.footerFim p {
+    margin: 0 0 0.6rem 0;
+    font-size: 0.8rem;
+}
+
+.footerFim a {
+    text-decoration: none;
+    color: #FFF8F3;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 760px) {
+    .gridPecas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===== Modal ===== */
+.modalFundo {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(43, 27, 36, 0.6);
+}
+
+.modal {
+    position: relative;
+    width: 100%;
+    max-width: 44rem;
+    box-sizing: border-box;
+    background: #FAE9E7;
+    border-radius: 2rem;
+    padding: 1rem;
+}
+
+.modalFechar {
+    position: absolute;
+    top: -0.9rem;
+    right: -0.9rem;
+    z-index: 1;
+    width: 3rem;
+    height: 3rem;
+    border: none;
+    border-radius: 50%;
+    background: #750D2C;
+    color: #FFF8F3;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.modalConteudo {
+    display: grid;
+    grid-template-columns: 0.8fr 1fr;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.modalConteudo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 185 / 282;
+    height: auto;
+    object-fit: cover;
+    border-radius: 1.5rem;
+    border: 2px solid #B8862B;
+}
+
+.modalInfo h2 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.modalCodigo {
+    margin: 0.3rem 0 1rem;
+    font-size: 0.95rem;
+}
+
+.modalRotulo {
+    margin: 1rem 0 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.modalTamanhos {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.pilula {
+    border: 1px solid #CDB8AE;
+    background: #FFF8F3;
+    color: #2B1B24;
+    border-radius: 999px;
+    padding: 0.35rem 1.1rem;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.pilula.ativa {
+    background: #750D2C;
+    border-color: #750D2C;
+    color: #FFF8F3;
+}
+
+.modalLinha {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+#modalPreco {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.modalAcao {
+    width: 100%;
+}
+
+.modalAviso {
+    margin: 0.5rem 0 0;
+    text-align: center;
+    font-size: 0.75rem;
+}
+
+.modalConfirma {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.modalConfirma i {
+    font-size: 3.5rem;
+    color: #C2416B;
+}
+
+.modalBotoes {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+button[disabled] {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* ===== Sacola ===== */
+.sacolaPagina {
+    background: #FFF8F3;
+    min-height: 60vh;
+    padding: 2.5rem 1rem 3rem;
+    box-sizing: border-box;
+}
+
+.sacolaTabela,
+.sacolaRodape {
+    width: 86%;
+    max-width: 78rem;
+    margin: 0 auto;
+}
+
+.sacolaTabela {
+    border: 1px solid #B8862B;
+    border-radius: 1.5rem;
+    overflow: hidden;
+}
+
+/* As 6 colunas têm as mesmas proporções do seu design */
+.sacolaCabecalho,
+.sacolaLinha {
+    display: grid;
+    grid-template-columns: 42.5fr 15.7fr 14.8fr 10.8fr 10.5fr 5.7fr;
+    align-items: center;
+    gap: 0;
+    text-align: center;
+}
+
+.sacolaCabecalho {
+    background: #F0CECA;
+    padding: 1.5rem 0;
+}
+
+.sacolaCabecalho span {
+    font-size: 0.85rem;
+}
+
+.sacolaCabecalho span:first-child {
+    text-align: left;
+    padding-left: 8.5rem;
+}
+
+.sacolaLinha {
+    padding: 1.2rem 0;
+}
+
+.sacolaLinha+.sacolaLinha {
+    border-top: 1px solid #EBD9CF;
+}
+
+/* Divisórias verticais (antes de Tamanho, Quantidade e Preço), curtas como no design */
+.sacolaLinha>div:nth-child(2),
+.sacolaLinha>div:nth-child(3),
+.sacolaLinha>div:nth-child(4) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 7.5rem;
+    border-left: 1px solid #E4CFC6;
+}
+
+.colProduto {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-align: left;
+    padding-left: 5.7rem;
+}
+
+.colProduto img {
+    width: 9.5rem;
+    height: 10rem;
+    object-fit: cover;
+    border-radius: 1.3rem;
+    border: 2px solid #B8862B;
+}
+
+.colProduto strong {
+    font-size: 0.95rem;
+}
+
+.colProduto p {
+    margin: 0.4rem 0 0;
+    font-size: 0.85rem;
+}
+
+.colPreco,
+.colSub strong {
+    font-size: 0.9rem;
+}
+
+.sacolaLinha select {
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    border: 1px solid #E4CFC6;
+    border-radius: 999px;
+    padding: 0.4rem 1.9rem 0.4rem 0.9rem;
+    font-size: 0.85rem;
+    background: #FFF8F3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23750D2C' stroke-width='2' d='M2 5l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 0.7rem center;
+}
+
+.lixeira {
+    justify-self: center;
+    width: 2.6rem;
+    height: 2.6rem;
+    border: none;
+    border-radius: 50%;
+    background: #F0CECA;
+    color: #750D2C;
+    cursor: pointer;
+}
+
+.sacolaRodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.sacolaTotais {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+    width: 19.5rem;
+}
+
+.totalPilula {
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 0.9rem;
+    background: #F0CECA;
+    border-radius: 999px;
+    padding: 0.65rem 1.5rem;
+}
+
+.sacolaVazia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.4rem;
+    padding: 3rem 1rem 4rem;
+}
+
+.sacolaVazia img {
+    width: 14rem;
+}
+
+.sacolaVazia h1 {
+    margin: 0.5rem 0 0;
+    font-size: 3.5rem;
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.sacolaVazia p {
+    margin: 0 0 0.8rem;
+    font-size: 0.85rem;
+}
+
+.sacolaVazia .btnCheio {
+    padding: 0.45rem 1.4rem;
+    font-size: 0.8rem;
+}
+
+nav,
+nav>div {
+    display: contents;
+}
+
+.navegador {
+    box-shadow: 0 2px 8px rgba(43, 27, 36, 0.08);
+}
+
+.btnMenu {
+    display: none;
+}
+
+
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 7rem;
+    }
+
+    .superior p {
+        margin: 0;
+        font-size: 0.8rem;
+    }
+
+    /* Menu: logo + busca/sacola em cima, links numa 2ª linha */
+    .navegador {
+        grid-template-columns: auto 1fr;
+        padding: 0 1rem;
+    }
+
+    .navegador img {
+        width: 3.5rem;
+        height: 3.5rem;
+    }
+
+    .alinhamentoNavegador {
+        gap: 0.75rem;
+    }
+
+    .busca input {
+        width: 9.5rem;
+    }
+
+    .btnMenu {
+        display: flex;
+        align-items: center;
+        background: none;
+        border: none;
+        padding: 0;
+        cursor: pointer;
+    }
+
+    .btnMenu i {
+        font-size: 1.8rem;
+        color: #C2416B;
+    }
+
+    .linksNavegador {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        padding: 0.25rem 1rem 0.75rem;
+        background: #FFFFFF;
+        border-top: 1px solid #F0CECA;
+        box-shadow: 0 10px 18px rgba(43, 27, 36, 0.12);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-0.5rem);
+        transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+    }
+
+    .linksNavegador.aberto {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    .linksNavegador a {
+        padding: 0.9rem 0.5rem;
+        border-bottom: 1px solid #F5E6E2;
+    }
+
+    .linksNavegador a:last-of-type {
+        border-bottom: none;
+    }
+
+    .tracoNav {
+        display: none;
+    }
+
+    /* Início */
+    .superiorInicio {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 0 1rem;
+    }
+
+    .alinhamentoInicio img {
+        width: 100%;
+        max-width: 25rem;
+        height: 22rem;
+    }
+
+    .superiorDireito {
+        width: 100%;
+    }
+
+    .superiorDireito h1,
+    .superiorDireito span {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .superiorDireito h2 {
+        font-size: 0.9rem;
+        text-align: center;
+    }
+
+    .superiorDireito p {
+        width: auto;
+        height: auto;
+        font-size: 1.1rem;
+    }
+
+    .botoesSD {
+        flex-wrap: wrap;
+        gap: 1rem;
+        width: 100%;
+    }
+
+    .botoesSD a {
+        flex: 1 1 12rem;
+    }
+
+    .botoesSD button {
+        width: 100%;
+    }
+
+    .superiorFinal {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        margin: 1rem;
+    }
+
+    .interiorSF {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Categorias */
+    .alinhamentoCategoria {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .card img {
+        width: 6rem;
+        height: 7rem;
+    }
+
+    /* Peças */
+    .gridPecas {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .cardIndividual img {
+        height: 13rem;
+    }
+
+    .cardAlinha {
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .botaoPeca button {
+        width: 9rem;
+        font-size: 0.8rem;
+    }
+
+    /* Sobre */
+    .sobre {
+        flex-direction: column;
+    }
+
+    .sobreEsquerdo {
+        flex-direction: column;
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+    .sobreEsquerdo p {
+        width: auto;
+    }
+
+    .sobreDireito {
+        width: 100%;
+        height: auto;
+        padding: 1rem 0;
+        box-sizing: border-box;
+    }
+
+    .sobreDireito h6 {
+        padding-bottom: 1rem;
+        text-align: center;
+    }
+
+    .internoSD {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    /* Rodapé */
+    .itensRodape {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 1rem;
+    }
+
+    .rodapeEsquerda,
+    .rodapeDireita {
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .itensRodape i{
+        font-size: 1.5rem;
+    }
+
+    .rodape .imagemRodape {
+        width: 12rem;
+    }
+
+    /* Modal: foto em cima, informações embaixo */
+    .modal {
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .modalFechar {
+        top: 0.5rem;
+        right: 0.5rem;
+        width: 2.6rem;
+        height: 2.6rem;
+    }
+
+    .modalConteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .modalConteudo img {
+        aspect-ratio: auto;
+        height: 14rem;
+    }
+
+    /* Sacola: cada linha vira um cartãozinho */
+    .sacolaTabela,
+    .sacolaRodape {
+        width: 100%;
+    }
+
+    .sacolaCabecalho {
+        display: none;
+    }
+
+    .sacolaLinha {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem 1rem;
+        padding: 1rem;
+        text-align: left;
+    }
+
+    .sacolaLinha>div:nth-child(2),
+    .sacolaLinha>div:nth-child(3),
+    .sacolaLinha>div:nth-child(4) {
+        border-left: none;
+        min-height: 0;
+        justify-content: flex-start;
+    }
+
+    .colProduto {
+        grid-column: 1 / -1;
+        padding-left: 0;
+    }
+
+    .colProduto img {
+        width: 6rem;
+        height: 6.5rem;
+    }
+
+    .colPreco::before {
+        content: "Preço: ";
+    }
+
+    .colSub::before {
+        content: "Subtotal: ";
+    }
+
+    .lixeira {
+        grid-column: 1 / -1;
+        justify-self: end;
+    }
+
+    .sacolaRodape {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .sacolaTotais {
+        width: 100%;
+    }
+
+    .sacolaVazia h1 {
+        font-size: 2rem;
+    }
+}
+
+.estadoCatalogo {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.estadoCatalogo[hidden] {
+    display: none;
+}
+
+.mensagemCatalogoVazio {
+    margin-bottom: 1rem;
+}
+
+.estadoCatalogo button {
+    background: none;
+    border: none;
+    color: #750D2C;
+    text-decoration: underline;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+}
+
+/* =====================================================================
+   ADIÇÕES AO styles.css  -  cole TUDO isto NO FINAL do seu styles.css
+   (nada do que já existe foi alterado; só entram regras novas)
+   ===================================================================== */
+
+/* ---------- Selo "Promoção" (a figurinha em cima da foto) ---------- */
+/* O selo se posiciona em relação à foto, por isso a div da foto vira "position: relative" */
+.fotoPeca {
+    position: relative;
+}
+
+.seloPromocao {
+    position: absolute;
+    top: 0.9rem;
+    left: 0.9rem;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.85rem;
+    background: #750D2C;
+    color: #FFF8F3;
+    border: 1px solid #B8862B;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transform: rotate(-6deg);                     /* o "jeitinho" de adesivo */
+    box-shadow: 0 3px 8px rgba(43, 27, 36, 0.25);
+    pointer-events: none;                         /* não atrapalha o clique no card */
+}
+
+.seloPromocao i {
+    font-size: 0.8rem;
+    color: #FFF8F3;
+}
+
+/* ---------- Preço com promoção: valor antigo riscado + valor novo ---------- */
+.blocoPreco {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0.5rem 0;
+    line-height: 1.25;
+}
+
+.blocoPreco p {
+    margin: 0;
+}
+
+.precoAntigo {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #8C7A82;
+}
+
+.precoPromo {
+    color: #750D2C;
+}
+
+/* ---------- Carrossel do início ---------- */
+.carrossel {
+    position: relative;
+    width: 25rem;
+    height: 30rem;
+    overflow: hidden;
+    border-radius: 2rem;
+    border: 1px solid #B8862B;
+    background: #F0CECA;
+    touch-action: pan-y;                          /* deixa a página rolar pra baixo e o carrossel arrastar pro lado */
+}
+
+/* Vence a regra ".alinhamentoInicio img": a foto preenche o carrossel inteiro */
+.carrossel img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 0;
+    border-radius: 0;
+}
+
+.slideCarrossel {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.03);
+    transition: opacity 0.7s ease, transform 0.7s ease, visibility 0.7s;
+}
+
+.slideCarrossel.ativo {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+
+/* Painel claro embaixo da foto: nome, preço, tamanhos e botão */
+.legendaSlide {
+    position: absolute;
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 0.9rem 1rem;
+    background: rgba(255, 248, 243, 0.96);
+    border: 1px solid #B8862B;
+    border-radius: 1.5rem;
+}
+
+.nomeSlide {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2B1B24;
+}
+
+.linhaSlide {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.legendaSlide p {
+    margin: 0;
+    font-weight: bold;
+}
+
+/* No painel do carrossel o preço fica alinhado à esquerda */
+.legendaSlide .blocoPreco {
+    align-items: flex-start;
+    margin: 0;
+}
+
+.tamanhosSlide {
+    display: flex;
+    gap: 0.35rem;
+}
+
+.tamanhosSlide span {
+    padding: 0.15rem 0.65rem;
+    border: 1px solid #CDB8AE;
+    border-radius: 999px;
+    background: #FFF8F3;
+    color: #2B1B24;
+    font-size: 0.8rem;
+}
+
+.botaoSlide {
+    width: 100%;
+    padding: 0.55rem 1rem;
+}
+
+/* Bolinhas */
+.pontosCarrossel {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 3;
+    display: flex;
+    gap: 0.45rem;
+}
+
+.pontoCarrossel {
+    width: 0.8rem;
+    height: 0.8rem;
+    padding: 0;
+    border: 1px solid #B8862B;
+    border-radius: 50%;
+    background: #FFF8F3;
+    cursor: pointer;
+}
+
+.pontoCarrossel.ativo {
+    background: #750D2C;
+}
+
+@media (max-width: 768px) {
+    .carrossel {
+        width: 100%;
+        max-width: 25rem;
+        height: 26rem;
+    }
+
+    .seloPromocao {
+        top: 0.6rem;
+        left: 0.6rem;
+        font-size: 0.65rem;
+        padding: 0.25rem 0.65rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .slideCarrossel {
+        transition: none;
+    }
+}

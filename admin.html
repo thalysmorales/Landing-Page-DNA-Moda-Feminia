@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <title>Painel da loja</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+  <section id="telaLogin" class="login" hidden>
+    <form class="caixa" id="formLogin">
+      <h1>Painel da loja</h1>
+      <label>E-mail <input id="loginEmail" type="email" autocomplete="username" required></label>
+      <label>Senha <input id="loginSenha" type="password" autocomplete="current-password" required></label>
+      <button class="btn" id="btnEntrar" type="submit">Entrar</button>
+      <p class="erro" id="loginErro" role="alert" hidden></p>
+    </form>
+  </section>
+
+
+  <main id="telaPainel" hidden>
+    <header class="topo">
+      <h1>Painel da loja</h1>
+      <button class="btn contorno" id="btnSair">Sair</button>
+    </header>
+
+    <nav class="abas">
+      <button class="aba ativa" data-aba="pecas">Peças</button>
+      <button class="aba" data-aba="cadastro">Cadastrar peça</button>
+    </nav>
+
+    <!-- ABA: lista, busca e baixa de estoque -->
+    <section id="abaPecas">
+      <input id="busca" class="busca" type="search" placeholder="Buscar por código ou nome (ex.: 002)">
+      <div id="semPecas" class="cartao" hidden>
+        <p class="info">Ainda não há peças cadastradas.</p>
+        <button class="btn" id="btnExemplos">Cadastrar peças de exemplo</button>
+      </div>
+      <div id="listaPecas"></div>
+    </section>
+
+
+    <!-- ABA: cadastro (e também EDIÇÃO: o mesmo formulário serve para os dois) -->
+    <section id="abaCadastro" hidden>
+      <div class="cartao formulario">
+        <!-- NOVO: só um dos dois textos aparece, conforme esteja cadastrando ou editando -->
+        <p class="info" id="infoNova">Código desta peça: <strong id="codigoNovo"></strong> (gerado automático)</p>
+        <p class="info" id="infoEdicao" hidden>Editando a peça <strong id="codigoEdicao"></strong></p>
+
+        <label>Nome <input id="fNome" type="text"></label>
+        <label>Preço (R$) <input id="fPreco" type="number" min="0" step="0.01"></label>
+
+        <!-- NOVO: promoção -->
+        <label class="check"><input id="fPromo" type="checkbox"> Peça em promoção</label>
+        <label id="blocoPromo" hidden>Valor promocional (R$)
+          <input id="fPrecoPromo" type="number" min="0" step="0.01">
+        </label>
+
+        <label>Categoria
+          <select id="fCategoria">
+            <option value="vestidos">Vestidos</option>
+            <option value="conjuntos">Conjuntos</option>
+            <option value="blusas">Blusas</option>
+            <option value="macacoes">Macacões</option>
+            <option value="calcas-shorts">Calças &amp; Shorts</option>
+            <option value="saias">Saias</option>
+          </select>
+        </label>
+        <label>Cor <input id="fCor" type="text"></label>
+        <div class="trio">
+          <label>Estoque P <input id="fP" type="number" min="0" value="0"></label>
+          <label>Estoque M <input id="fM" type="number" min="0" value="0"></label>
+          <label>Estoque G <input id="fG" type="number" min="0" value="0"></label>
+        </div>
+
+        <!-- NOVO: na edição, mostra as fotos que a peça já tem (com × para remover) -->
+        <div id="blocoFotosAtuais" hidden>
+          <p class="rotuloFotos">Fotos atuais (clique no × para remover)</p>
+          <div class="fotosAtuais" id="fotosAtuais"></div>
+        </div>
+
+        <label>Enviar fotos do computador (até 4 no total)
+          <input id="fArquivos" type="file" accept="image/*" multiple>
+        </label>
+        <button class="btn" id="btnSalvar">Salvar peça</button>
+        <!-- NOVO: só aparece durante a edição -->
+        <button class="btn contorno" id="btnCancelarEdicao" type="button" hidden>Cancelar edição</button>
+        <p class="erro" id="cadErro" hidden></p>
+      </div>
+    </section>
+
+    <p class="aviso" id="aviso" hidden></p>
+  </main>
+  <script type="module" src="admin.js"></script>
+</body>
+
+</html>
