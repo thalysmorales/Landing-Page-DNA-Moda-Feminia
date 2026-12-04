@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="nuPfWKXlL3ZmAf9H5Qh4m0ux5w1JQnoatLIqkFhQBTo" />
     <link rel="icon" type="image/png" href="img/logo.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
@@ -11,7 +12,68 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="styles.css">
-    <title>DNA Moda Feminina</title>
+    <title>DNA Moda Feminina | Roupas Femininas em Patos de Minas - MG</title>
+    <meta name="description"
+        content="DNA Moda Feminina: vestidos, conjuntos, blusas e mais em Patos de Minas - MG. Escolha online e peça pelo WhatsApp. Enviamos para todo o Brasil!">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#750D2C">
+    <link rel="canonical" href="https://landing-page-dna-moda-feminia.pages.dev/">
+
+    <!-- Facebook, WhatsApp, Instagram, LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="DNA Moda Feminina">
+    <meta property="og:title" content="DNA Moda Feminina | Roupas Femininas em Patos de Minas - MG">
+    <meta property="og:description"
+        content="Vestidos, conjuntos, blusas e mais. Escolha online e peça pelo WhatsApp. Enviamos para todo o Brasil!">
+    <meta property="og:url" content="https://landing-page-dna-moda-feminia.pages.dev/">
+    <meta property="og:image" content="https://landing-page-dna-moda-feminia.pages.dev/img/og-image.jpg">
+    <meta property="og:image:alt" content="DNA Moda Feminina - Moda que te faz bem!">
+
+    <!-- X / Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="DNA Moda Feminina | Roupas Femininas em Patos de Minas - MG">
+    <meta name="twitter:description"
+        content="Vestidos, conjuntos, blusas e mais. Peça pelo WhatsApp. Enviamos para todo o Brasil!">
+    <meta name="twitter:image" content="https://landing-page-dna-moda-feminia.pages.dev/img/og-image.jpg">
+
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://landing-page-dna-moda-feminia.pages.dev/#website",
+      "url": "https://landing-page-dna-moda-feminia.pages.dev/",
+      "name": "DNA Moda Feminina",
+      "alternateName": ["DNA Moda Feminina Patos de Minas", "DNA Moda"],
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "ClothingStore",
+      "@id": "https://landing-page-dna-moda-feminia.pages.dev/#loja",
+      "name": "DNA Moda Feminina",
+      "description": "Loja de moda feminina em Patos de Minas - MG. Vestidos, conjuntos, blusas, macacões, calças, shorts e saias. Enviamos para todo o Brasil.",
+      "url": "https://landing-page-dna-moda-feminia.pages.dev/",
+      "logo": "https://landing-page-dna-moda-feminia.pages.dev/img/logo.png",
+      "image": "https://landing-page-dna-moda-feminia.pages.dev/img/og-image.jpg",
+      "telephone": "+5534991559855",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Patos de Minas",
+        "addressRegion": "MG",
+        "addressCountry": "BR"
+      },
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "founder": { "@type": "Person", "name": "Dayana Aparecida Silva" },
+      "sameAs": [
+        "https://www.instagram.com/SEU_INSTAGRAM_AQUI"
+      ]
+    }
+  ]
+}
+</script>
 </head>
 
 <body>
@@ -22,8 +84,10 @@
                     <p>Enviamos para todo o Brasil!</p>
                 </div>
                 <div class="espacamentoSuperior">
-                    <i class="bi bi-instagram"></i>
-                    <i class="bi bi-whatsapp"></i>
+                    <a style="text-decoration: none;" href="https://www.instagram.com/dna_moda_feminina/"><i
+                            class="bi bi-instagram"></i></a>
+                    <a style="text-decoration: none;" href="https://wa.me/5534991559855"><i
+                            class="bi bi-whatsapp"></i></a>
                 </div>
             </div>
             <div class="navegador">
@@ -39,7 +103,8 @@
                 <div class="alinhamentoNavegador">
                     <div class="busca">
                         <i class="bi bi-search"></i>
-                        <input type="text" placeholder="Buscar por Categoria...">
+                        <input type="text" id="buscaCategoria" list="listaCategorias"
+                            placeholder="Buscar por Categoria..." autocomplete="off" aria-label="Buscar por categoria">
                     </div>
                     <div>
                         <a href="sacola.html" class="bolsaNavegador" aria-label="Abrir sacola">
@@ -75,7 +140,7 @@
                                     Conhecer coleção <i class="bi bi-arrow-right"></i>
                                 </button></a>
 
-                            <a href=""><button class="botoesSDcordois">
+                            <a href="https://wa.me/5534991559855"><button class="botoesSDcordois">
                                     Entrar em contato <i class="bi bi-whatsapp"></i>
                                 </button></a>
                         </div>
@@ -114,42 +179,42 @@
                 </div>
 
                 <div class="alinhamentoCategoria">
-                    <div class="card">
+                    <div data-filtro="vestidos" class="card">
                         <img src="img/vestido.png" alt="Vestidos">
                         <div class="alinhamentoCard">
                             <p>Vestidos</p>
                             <button data-filtro="vestidos"><i class="bi bi-chevron-right"></i></button>
                         </div>
                     </div>
-                    <div class="card">
+                    <div data-filtro="conjuntos" class="card">
                         <img src="img/conjunto.png" alt="Conjuntos">
                         <div class="alinhamentoCard">
                             <p>Conjuntos</p>
                             <button data-filtro="conjuntos"><i class="bi bi-chevron-right"></i></button>
                         </div>
                     </div>
-                    <div class="card">
+                    <div data-filtro="blusas" class="card">
                         <img src="img/blusa.png" alt="Blusas">
                         <div class="alinhamentoCard">
                             <p>Blusas</p>
                             <button data-filtro="blusas"><i class="bi bi-chevron-right"></i></button>
                         </div>
                     </div>
-                    <div class="card">
+                    <div data-filtro="macacoes" class="card">
                         <img src="img/macacao.png" alt="Macacões">
                         <div class="alinhamentoCard">
                             <p>Macacões</p>
                             <button data-filtro="macacoes"><i class="bi bi-chevron-right"></i></button>
                         </div>
                     </div>
-                    <div class="card">
+                    <div data-filtro="calcas-shorts" class="card">
                         <img src="img/calca.png" alt="Calças & Shorts">
                         <div class="alinhamentoCard">
                             <p>Calças & Shorts</p>
                             <button data-filtro="calcas-shorts"><i class="bi bi-chevron-right"></i></button>
                         </div>
                     </div>
-                    <div class="card">
+                    <div data-filtro="saias" class="card">
                         <img src="img/saia.png" alt="Saias">
                         <div class="alinhamentoCard">
                             <p>Saias</p>
@@ -240,11 +305,13 @@
 
                 <div class="rodapeDireita">
                     <div class="redesRodape">
-                        <i class="bi bi-instagram"></i>
-                        <i class="bi bi-whatsapp"></i>
+                        <a style="text-decoration: none;" href="https://www.instagram.com/dna_moda_feminina/"><i
+                                class="bi bi-instagram"></i></a>
+                        <a style="text-decoration: none;" href="https://wa.me/5534991559855"><i
+                                class="bi bi-whatsapp"></i></a>
                     </div>
                     <div>
-                        <a href=""><button>
+                        <a href="https://wa.me/5534991559855"><button>
                                 <i class="bi bi-chat-dots"></i> Fale comigo
                             </button></a>
                     </div>
@@ -304,6 +371,7 @@
     <script defer src="sacola.js"></script>
     <script defer src="interactive.js"></script>
     <script defer src="carrossel.js"></script>
+    <script defer src="buscarcategoria.js"></script>
 </body>
 
 </html>

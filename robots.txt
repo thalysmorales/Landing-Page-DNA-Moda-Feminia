@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /sacola.html
+
+Sitemap: https://landing-page-dna-moda-feminia.pages.dev/sitemap.xml
